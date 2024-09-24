@@ -1,1 +1,1 @@
-[Test1](tutorial/EarthOnline/地球Online高级模式入门指南(测试).md)
+[Test1](https://github.com/BingGoqi/kaktus/blob/main/tutorial/EarthOnline/%E5%9C%B0%E7%90%83Online%E9%AB%98%E7%BA%A7%E6%A8%A1%E5%BC%8F%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97(%E6%B5%8B%E8%AF%95).md)
